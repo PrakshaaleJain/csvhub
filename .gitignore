@@ -1,0 +1,11 @@
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# CSV files
+*.csv
+
+# Python
+__pycache__/
+
